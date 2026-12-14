@@ -2,6 +2,20 @@
 
 An **unofficial Catppuccin-based theme extension for Visual Studio 2026**.
 
+> [!IMPORTANT]
+> **Project status: No longer actively maintained**
+>
+> As of December 15, 2026 (JST), this extension is no longer available on the Visual Studio Marketplace.
+> The source code and existing [GitHub Releases](https://github.com/sysCat64/CatppuccinModernForVisualStudio/releases) will remain available for historical reference.
+>
+> The maintainer no longer uses Visual Studio 2026, and no further updates or active support are planned.
+> Compatibility with future Visual Studio updates is not guaranteed.
+>
+> For ongoing development, please refer to the official [Catppuccin for Visual Studio](https://github.com/catppuccin/visual-studio) project.
+> For context regarding the Marketplace removal, see [Issue #1](https://github.com/sysCat64/CatppuccinModernForVisualStudio/issues/1).
+>
+> Thank you to everyone who has used this theme!
+
 This theme was created primarily for personal use,  
 with support for the Visual Studio 2026 theme extension system.
 
@@ -42,9 +56,7 @@ This extension brings the well-known
 
 ## Background
 
-The existing *Catppuccin for Visual Studio* theme is currently in the process
-of being updated for Visual Studio 2026, and at the time of creation,
-an officially compatible version was not yet available.
+When this project was created, the official [Catppuccin for Visual Studio](https://github.com/catppuccin/visual-studio) theme was not yet compatible with Visual Studio 2026.
 
 Therefore, this theme was created:
 
@@ -66,7 +78,7 @@ and is not directly affiliated with the official Catppuccin project.
 
 ---
 
-## Supported Environment
+## Originally Supported Environment
 
 - Visual Studio 2026
 - Windows 10 / Windows 11
@@ -75,9 +87,11 @@ and is not directly affiliated with the official Catppuccin project.
 
 ## Installation
 
-### Option 1: Install via VSIX (Recommended)
+The Marketplace listing has been removed. The existing release is provided as-is, without active maintenance.
 
-1. Download the `.vsix` file from GitHub Releases
+### Option 1: Install via VSIX
+
+1. Download the `.vsix` file from [GitHub Releases](https://github.com/sysCat64/CatppuccinModernForVisualStudio/releases)
 2. Double-click the file to install
 3. Restart Visual Studio
 4. Navigate to  
